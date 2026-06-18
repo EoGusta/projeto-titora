@@ -1,7 +1,7 @@
 function Header() {
   return (
     <header className="header-principal">
-      <h1>Catálogo TMDB</h1>
+      <h1>Projeto Titora</h1>
     </header>
   );
 }
