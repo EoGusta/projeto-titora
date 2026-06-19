@@ -18,7 +18,7 @@ Para rodar este projeto na sua máquina, certifique-se de ter o Node.js instalad
    npm install
    ```
 
-   ## Description
+## 📄 Description
    Neste projeto, implementamos algumas funções simples, como o filtro de busca por gênero e nacionalidade, um menu de opções no lado esquerdo do site e algumas páginas, como a página padrão e outra para a exibição de atores e atrizes e uma pagina de detalhamento dos atores, tais como biografia, data de nascimento e local de nascimento , e uma aba de categorias
 
 * **Link do Site Online:** [ProjetoTitora](https://ProjetoTitora.netlify.app)
